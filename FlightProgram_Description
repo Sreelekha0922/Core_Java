@@ -1,0 +1,35 @@
+✅ Key Features:
+->Attributes: Airline name, flight number, boarding point, destination, speed, distance.
+
+->Flight No. Rule: 6-character format — first 3 from boarding point + last 3 from ASCII-based calculation of destination.
+Example:
+
+Boarding Point = Pune → First 3 letters = PUN
+
+Destination Point = Chennai
+→ First 3 letters = CHE
+→ ASCII: C = 67, H = 72, E = 69
+→ Multiply: 67 × 72 × 69 = 332136
+→ 332136 / 10 = 33213.6
+→ Last 3 digits = 213
+
+So, Flight No = PUN213
+
+->Valid Airlines: AirIndia, Indigo, Kingfisher.
+
+->Boarding Point: Hyderabad only.
+
+->Destinations: Chennai, Mumbai, Delhi.
+
+->Speed: Between 500–600 mph.
+
+⚙️ Operations:
+->Encapsulated classes to store and manage data.
+
+->Separate validation layer to check all rules.
+
+->Special method for initialization.
+
+->Conversion from miles to kilometers.
+
+->Calculate travel time in seconds.
